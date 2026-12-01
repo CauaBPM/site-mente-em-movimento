@@ -8,7 +8,7 @@ import { ilustracoes } from '../ilustracoes';
 
 export const inicio = {
   seo: {
-    titulo: 'Mente em Movimento | Saúde Mental e Cognitiva em Vila Velha – ES',
+    titulo: 'Clínica de Saúde Mental em Vila Velha | Mente em Movimento',
     descricao:
       'Psiquiatria, neuropsicologia, psicologia, psicopedagogia, reforço escolar e orientação parental em Vila Velha – ES. Presencial, online e a domicílio.',
   },

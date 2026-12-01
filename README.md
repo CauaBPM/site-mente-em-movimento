@@ -110,7 +110,7 @@ Regras de edição:
    variável `NODE_VERSION=22` (ou use o `.nvmrc`).
 4. Em **Settings → Variables and Secrets**, cadastre `SITE_URL` e, quando for o caso, as variáveis do formulário e da análise.
 5. A pasta `functions/` vira automaticamente a rota `POST /api/contato`. Opcional: crie um binding de _Rate Limiting_ chamado `RATE_LIMITER`.
-6. **Domínio:** em _Custom domains_, adicione o domínio raiz (ex.: `menteemmovimentovv.com.br`) e o `www`.
+6. **Domínio:** em _Custom domains_, adicione o domínio raiz (`clinicamenteemmovimento.com.br`) e o `www`.
    - Com o DNS na Cloudflare, os registros são criados automaticamente. Fora dela, crie um `CNAME` de `www` para `<projeto>.pages.dev`
      e aponte o domínio raiz conforme as instruções do painel.
    - **www → domínio raiz:** crie uma _Redirect Rule_ (Rules → Redirect Rules): quando _hostname_ for `www.<domínio>`,

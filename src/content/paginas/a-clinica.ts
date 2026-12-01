@@ -1,7 +1,7 @@
 /** TEXTOS DA PÁGINA /a-clinica */
 export const aClinica = {
   seo: {
-    titulo: 'A clínica em Vila Velha | Mente em Movimento',
+    titulo: 'Sobre a clínica em Vila Velha – ES | Mente em Movimento',
     descricao:
       'Centro de saúde mental e cognitiva na Praia das Gaivotas, em Vila Velha – ES: cuidado humanizado, ético e integrado, da infância à terceira idade.',
   },

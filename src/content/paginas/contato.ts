@@ -3,7 +3,7 @@ import { clinica } from '../clinica';
 
 export const contato = {
   seo: {
-    titulo: 'Contato e endereço em Vila Velha | Mente em Movimento',
+    titulo: 'Contato e endereço em Vila Velha – ES | Mente em Movimento',
     descricao:
       'Agende pelo WhatsApp (27) 99792-9358. Praia das Gaivotas, Vila Velha – ES. Segunda a sexta, das 7h às 20h. Presencial, online e a domicílio.',
   },

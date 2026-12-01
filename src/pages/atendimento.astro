@@ -12,7 +12,7 @@ import { faqPublicada } from '@/content/faq';
 import { whatsappLink, telefoneHref } from '@/lib/whatsapp';
 import { clinica } from '@/content/clinica';
 import { inline } from '@/lib/texto';
-import { breadcrumbs } from '@/lib/dados-estruturados';
+import { breadcrumbs, faqPage } from '@/lib/dados-estruturados';
 
 const trilha = [
   { nome: 'Início', caminho: '/' },
@@ -35,7 +35,7 @@ const indice = [
   titulo={atendimento.seo.titulo}
   descricao={atendimento.seo.descricao}
   caminho="/atendimento"
-  dados={[breadcrumbs(site, trilha)]}
+  dados={[breadcrumbs(site, trilha), faqPage(faqPublicada)]}
 >
   <CabecalhoPagina
     h1={atendimento.h1}

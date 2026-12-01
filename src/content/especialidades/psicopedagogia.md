@@ -5,8 +5,8 @@ ordem: 5
 consultaMedica: false
 grupo: mente-cognicao-aprendizagem
 seo:
-  titulo: Psicopedagogia em Vila Velha | Mente em Movimento
-  descricao: 'Psicopedagogia para crianças, adultos e idosos em Vila Velha – ES: alfabetização, dificuldades de aprendizagem e orientação familiar.'
+  titulo: Psicopedagogo em Vila Velha – ES | Mente em Movimento
+  descricao: 'Psicopedagogo em Vila Velha – ES para crianças, adultos e idosos: alfabetização, dificuldades de aprendizagem e orientação familiar.'
 h1: Psicopedagogia em Vila Velha
 resumo: Apoio à aprendizagem em todas as idades, com alfabetização, dificuldades de aprendizagem e orientação familiar.
 termoWhatsApp: psicopedagogia
@@ -56,3 +56,5 @@ A psicopedagogia se dedica ao processo de aprendizagem: como cada pessoa aprende
 Dificuldades para ler, escrever, calcular ou se organizar nos estudos podem ter origens diversas. O olhar psicopedagógico considera a pessoa como um todo, incluindo a história escolar, a rotina, as emoções envolvidas e o ambiente familiar.
 
 O trabalho não se limita à infância. Adultos que não tiveram a oportunidade de se alfabetizar, pessoas que desejam retomar os estudos e idosos que querem manter-se ativos também podem se beneficiar do acompanhamento.
+
+Quem procura um psicopedagogo em Vila Velha também pode conhecer o [reforço escolar](/especialidades#reforco-escolar) da clínica, voltado ao apoio às atividades escolares e à organização da rotina de estudos.

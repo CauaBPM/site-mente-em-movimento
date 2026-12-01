@@ -5,8 +5,8 @@ ordem: 3
 consultaMedica: false
 grupo: mente-cognicao-aprendizagem
 seo:
-  titulo: Avaliação Neuropsicológica em Vila Velha | Mente em Movimento
-  descricao: Avaliação neuropsicológica de memória, atenção e aprendizagem, investigação de TDAH e TEA e reabilitação cognitiva em Vila Velha – ES.
+  titulo: Avaliação Neuropsicológica em Vila Velha – ES
+  descricao: 'Avaliação neuropsicológica em Vila Velha – ES: memória, atenção e aprendizagem, avaliação de TDAH e de autismo (TEA) e reabilitação cognitiva.'
 h1: Neuropsicologia em Vila Velha
 resumo: Avaliação de memória, atenção e raciocínio, investigação de TDAH e TEA e reabilitação cognitiva, da infância à terceira idade.
 termoWhatsApp: neuropsicologia
@@ -66,3 +66,5 @@ A neuropsicologia estuda a relação entre o funcionamento do cérebro e o compo
 Na prática clínica, o trabalho tem dois eixos. O primeiro é a **avaliação neuropsicológica**, que usa entrevistas, testes padronizados e observação para descrever pontos fortes e dificuldades de cada pessoa. O segundo é a **reabilitação e estimulação cognitiva**, que usa esse conhecimento para planejar atividades que ajudem no dia a dia.
 
 Uma avaliação bem conduzida não serve apenas para dar nome a uma dificuldade. Ela ajuda a família, a escola e os outros profissionais a entender **como** aquela pessoa funciona e **o que** pode apoiá-la, da criança em alfabetização ao idoso que deseja manter a autonomia.
+
+Entre os motivos mais comuns para buscar uma avaliação neuropsicológica em Vila Velha estão a **avaliação de TDAH** e a **avaliação de autismo (TEA)**. Nesses casos, a avaliação descreve o funcionamento cognitivo e comportamental e contribui para a investigação, mas o diagnóstico é construído com a integração de informações clínicas e, quando necessário, com outros profissionais.

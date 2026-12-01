@@ -4,7 +4,7 @@ import { ilustracoes } from '../ilustracoes';
 
 export const atendimento = {
   seo: {
-    titulo: 'Atendimento em Vila Velha | Mente em Movimento',
+    titulo: 'Atendimento e agendamento em Vila Velha | Mente em Movimento',
     descricao:
       'Atendimento presencial, online e a domicílio em Vila Velha – ES, de segunda a sexta, das 7h às 20h. Como agendar, o que levar e perguntas frequentes.',
   },
@@ -41,7 +41,7 @@ export const atendimento = {
       {
         titulo: 'Reabilitação e estimulação cognitiva',
         texto:
-          'Atividades planejadas para exercitar funções cognitivas, com foco em autonomia e qualidade de vida.',
+          'Estimulação cognitiva para idosos, com atividades planejadas para exercitar funções cognitivas e foco em autonomia e qualidade de vida.',
         href: '/especialidades/neuropsicologia',
         rotulo: 'Neuropsicologia',
       },
