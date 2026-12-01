@@ -9,9 +9,9 @@ const env = loadEnv(process.env.NODE_ENV ?? 'production', process.cwd(), '');
 
 /**
  * Domínio canônico do site (sem barra no final).
- * PENDENTE: confirmar o domínio com a clínica (ver PENDENCIAS.md).
+ * Domínio definitivo (Hostinger).
  */
-const SITE_URL = (env.SITE_URL || 'https://menteemmovimentovv.com.br').replace(/\/$/, '');
+const SITE_URL = (env.SITE_URL || 'https://clinicamenteemmovimento.com.br').replace(/\/$/, '');
 
 /**
  * Subcaminho de publicação (ex.: "/site-mente-em-movimento" no GitHub Pages).

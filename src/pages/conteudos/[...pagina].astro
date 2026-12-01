@@ -1,0 +1,88 @@
+---
+/**
+ * /conteudos — listagem CONDICIONAL.
+ * Só é gerada quando há ao menos um artigo com `rascunho: false` em
+ * src/content/conteudos/. Sem artigos publicados, não existe página nem
+ * entrada no sitemap.
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CabecalhoPagina from '@/components/CabecalhoPagina.astro';
+import { conteudosPublicados, rotaConteudo } from '@/lib/conteudo';
+import { breadcrumbs } from '@/lib/dados-estruturados';
+
+export async function getStaticPaths() {
+  const artigos = await conteudosPublicados();
+  return artigos.length > 0 ? [{ params: { pagina: undefined } }] : [];
+}
+
+const artigos = await conteudosPublicados();
+const trilha = [
+  { nome: 'Início', caminho: '/' },
+  { nome: 'Conteúdos', caminho: '/conteudos' },
+];
+const site = Astro.site!;
+---
+
+<BaseLayout
+  titulo="Conteúdos sobre saúde mental e cognição | Mente em Movimento"
+  descricao="Textos educativos da Mente em Movimento, em Vila Velha – ES, sobre avaliação, aprendizagem e cuidado em saúde mental para pacientes e familiares."
+  caminho="/conteudos"
+  dados={[breadcrumbs(site, trilha)]}
+>
+  <CabecalhoPagina
+    h1="*Conteúdos*"
+    intro="Textos para entender melhor cada etapa do cuidado. Eles não substituem uma avaliação profissional."
+    sobretitulo="Para pacientes e familiares"
+    trilha={trilha}
+  />
+  <section class="secao fundo-branco" aria-label="Artigos">
+    <ul class="contem lista-artigos">
+      {artigos.map((a) => (
+        <li>
+          <a class="artigo-cartao" href={rotaConteudo(a.id)}>
+            <h2>{a.data.titulo}</h2>
+            <p>{a.data.descricao}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>
+
+<style>
+  .lista-artigos {
+    display: grid;
+    gap: 1.25rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .artigo-cartao {
+    display: block;
+    padding: 1.75rem;
+    border: 1px solid var(--linha);
+    border-radius: var(--raio);
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .artigo-cartao:hover {
+    border-color: var(--mare);
+  }
+
+  .artigo-cartao h2 {
+    margin: 0 0 0.5rem;
+    font-size: var(--fs-h3);
+  }
+
+  .artigo-cartao p {
+    margin: 0;
+    color: var(--ardosia);
+  }
+
+  @media (min-width: 900px) {
+    .lista-artigos {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

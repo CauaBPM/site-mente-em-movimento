@@ -5,7 +5,7 @@ ordem: 4
 consultaMedica: false
 grupo: mente-cognicao-aprendizagem
 seo:
-  titulo: Psicólogo em Vila Velha | Mente em Movimento
+  titulo: Psicólogo em Vila Velha – ES | Mente em Movimento
   descricao: Atendimento psicológico em Vila Velha – ES para cuidar de emoções, comportamento e relações, com escuta ética, sigilo e plano individualizado.
 h1: Psicologia em Vila Velha
 resumo: Psicoterapia para cuidar de emoções, comportamento e relações, com escuta ética e sigilo.
@@ -52,3 +52,5 @@ A psicologia clínica cuida da saúde mental por meio da escuta e da relação t
 O psicólogo é um profissional da saúde com registro no Conselho Regional de Psicologia. Seu trabalho segue o Código de Ética Profissional, que garante o sigilo e orienta uma atuação responsável, sem promessas de resultado.
 
 Cada processo é único. O ritmo, os objetivos e a duração do acompanhamento dependem da história e das necessidades de cada pessoa, e são conversados ao longo do caminho.
+
+Para quem procura um psicólogo em Vila Velha, a Mente em Movimento fica na Praia das Gaivotas, perto de Itapuã e da Praia da Costa, e também recebe pessoas de outras cidades da região, como Vitória.

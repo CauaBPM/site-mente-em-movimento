@@ -5,7 +5,7 @@ ordem: 1
 consultaMedica: true
 grupo: medica
 seo:
-  titulo: Psiquiatra em Vila Velha | Mente em Movimento
+  titulo: Psiquiatra em Vila Velha – ES | Mente em Movimento
   descricao: Consultas de psiquiatria em Vila Velha – ES para avaliação e acompanhamento médico da saúde mental, integradas à psicologia e à neuropsicologia.
 h1: Psiquiatria em Vila Velha
 resumo: Consulta médica para avaliação, diagnóstico e acompanhamento da saúde mental.
@@ -55,3 +55,5 @@ A psiquiatria é a especialidade médica que cuida do diagnóstico, do tratament
 Por ser uma consulta médica, o psiquiatra pode solicitar exames, avaliar a necessidade de medicamentos e acompanhar seus efeitos ao longo do tempo. A conversa, porém, continua sendo o centro da consulta: entender a história, o contexto e as necessidades de cada pessoa é o que orienta qualquer decisão.
 
 Procurar um psiquiatra é uma forma de cuidado, não um sinal de fraqueza. Muitas pessoas se beneficiam de um acompanhamento que combina a consulta médica com a psicoterapia e com outras áreas da saúde.
+
+Para quem procura um psiquiatra em Vila Velha, a Mente em Movimento fica na Praia das Gaivotas, perto de Itapuã e da Praia da Costa, e também recebe pessoas de outras cidades da região, como Vitória.

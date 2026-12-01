@@ -103,4 +103,22 @@ const equipe = defineCollection({
       }),
 });
 
-export const collections = { especialidades, equipe };
+/**
+ * Conteúdos educativos — um arquivo .md por artigo em src/content/conteudos/.
+ * `rascunho: true` (padrão) → o artigo não gera página, não entra em listagens
+ * nem no sitemap. Só mude para `false` depois da revisão.
+ */
+const conteudos = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/conteudos' }),
+  schema: z.object({
+    titulo: z.string(),
+    descricao: z.string().max(155),
+    /** Título da aba/Google. Padrão: "{titulo} | Mente em Movimento". */
+    tituloSeo: z.string().max(62).optional(),
+    especialidade: slugsEspecialidades,
+    rascunho: z.boolean().default(true),
+    publicadoEm: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { especialidades, equipe, conteudos };

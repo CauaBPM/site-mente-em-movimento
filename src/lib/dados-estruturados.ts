@@ -106,3 +106,22 @@ export function pessoa(site: URL | string, p: Profissional) {
     worksFor: { '@id': idClinica(site) },
   };
 }
+
+/** Remove a sintaxe de link [texto](/caminho), mantendo só o texto visível. */
+const textoSimples = (s: string) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*/g, '');
+
+/**
+ * FAQPage — use só com perguntas e respostas que aparecem na página.
+ * Não marque a mesma FAQ em mais de uma página (a da página inicial repete a de /atendimento).
+ */
+export function faqPage(perguntas: { pergunta: string; resposta: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: perguntas.map((p) => ({
+      '@type': 'Question',
+      name: textoSimples(p.pergunta),
+      acceptedAnswer: { '@type': 'Answer', text: textoSimples(p.resposta) },
+    })),
+  };
+}

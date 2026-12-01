@@ -1,0 +1,94 @@
+---
+/**
+ * /conteudos/{slug} — um artigo educativo.
+ * Só artigos com `rascunho: false` geram página (ver src/content.config.ts).
+ */
+import { getEntry, render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CabecalhoPagina from '@/components/CabecalhoPagina.astro';
+import { conteudosPublicados, rotaConteudo, rotaEspecialidade } from '@/lib/conteudo';
+import { breadcrumbs, medicalWebPage } from '@/lib/dados-estruturados';
+
+export async function getStaticPaths() {
+  const artigos = await conteudosPublicados();
+  return artigos.map((a) => ({ params: { slug: a.id }, props: { artigo: a } }));
+}
+
+const { artigo } = Astro.props;
+const d = artigo.data;
+const { Content } = await render(artigo);
+const especialidade = await getEntry('especialidades', d.especialidade);
+const caminho = rotaConteudo(artigo.id);
+const trilha = [
+  { nome: 'Início', caminho: '/' },
+  { nome: 'Conteúdos', caminho: '/conteudos' },
+  { nome: d.titulo, caminho },
+];
+const site = Astro.site!;
+---
+
+<BaseLayout
+  titulo={d.tituloSeo ?? `${d.titulo} | Mente em Movimento`}
+  descricao={d.descricao}
+  caminho={caminho}
+  dados={[
+    breadcrumbs(site, trilha),
+    medicalWebPage(site, {
+      nome: d.titulo,
+      descricao: d.descricao,
+      caminho,
+      slug: d.especialidade,
+    }),
+  ]}
+>
+  <CabecalhoPagina h1={d.titulo} intro={d.descricao} sobretitulo="Conteúdos" trilha={trilha} />
+  <article class="secao fundo-branco">
+    <div class="contem artigo">
+      <Content />
+      {especialidade && (
+        <p class="artigo-relacionada">
+          Saiba mais sobre a{' '}
+          <a href={rotaEspecialidade(especialidade.id)}>{especialidade.data.nome.toLowerCase()}</a>{' '}
+          na Mente em Movimento.
+        </p>
+      )}
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .artigo {
+    max-width: var(--medida);
+  }
+
+  .artigo :global(h2) {
+    margin: 2.5rem 0 0.75rem;
+    font-size: var(--fs-h3);
+  }
+
+  .artigo :global(p),
+  .artigo :global(li) {
+    line-height: 1.7;
+  }
+
+  .artigo :global(p) {
+    margin: 0 0 1.1rem;
+  }
+
+  .artigo :global(ul),
+  .artigo :global(ol) {
+    margin: 0 0 1.1rem;
+    padding-left: 1.25rem;
+  }
+
+  .artigo :global(li + li) {
+    margin-top: 0.35rem;
+  }
+
+  .artigo-relacionada {
+    margin-top: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--linha);
+    color: var(--ardosia);
+  }
+</style>

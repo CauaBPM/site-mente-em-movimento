@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 
 export type Especialidade = CollectionEntry<'especialidades'>;
 export type Profissional = CollectionEntry<'equipe'>;
+export type Conteudo = CollectionEntry<'conteudos'>;
 
 /** Especialidades publicadas (status "confirmado"), em ordem. */
 export async function especialidadesPublicadas(): Promise<Especialidade[]> {
@@ -18,3 +19,13 @@ export async function equipeConfirmada(): Promise<Profissional[]> {
 }
 
 export const rotaEspecialidade = (slug: string) => `/especialidades/${slug}`;
+
+/** Artigos publicados (rascunho: false). Rascunhos nunca geram página nem entram no sitemap. */
+export async function conteudosPublicados(): Promise<Conteudo[]> {
+  const todos = await getCollection('conteudos', (c) => c.data.rascunho === false);
+  return todos.sort(
+    (a, b) => (b.data.publicadoEm?.getTime() ?? 0) - (a.data.publicadoEm?.getTime() ?? 0),
+  );
+}
+
+export const rotaConteudo = (slug: string) => `/conteudos/${slug}`;

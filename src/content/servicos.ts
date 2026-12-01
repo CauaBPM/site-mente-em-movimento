@@ -27,7 +27,7 @@ export const servicos: Servico[] = [
     nome: 'Reforço escolar',
     resumo: 'Apoio às atividades escolares e à organização da rotina de estudos.',
     descricao:
-      'Apoio ao processo de aprendizagem, respeitando as necessidades e o ritmo de cada estudante, para favorecer uma rotina de estudos mais organizada.',
+      'Reforço escolar em Vila Velha, com apoio ao processo de aprendizagem, respeitando as necessidades e o ritmo de cada estudante, para favorecer uma rotina de estudos mais organizada.',
     itens: [
       'Apoio às atividades e aos conteúdos escolares',
       'Atenção às dificuldades de aprendizagem',

@@ -28,8 +28,15 @@ import { clinica, enderecoCompleto } from '@/content/clinica';
   document.querySelectorAll<HTMLElement>('[data-mapa]').forEach((mapa) => {
     const botao = mapa.querySelector<HTMLButtonElement>('[data-mapa-carregar]');
     botao?.addEventListener('click', () => {
+      const src = mapa.dataset.src ?? '';
+      // Só carrega mapas do Google (evita iframe de origem inesperada)
+      if (!/^https:\/\/(www|maps)\.google\.com\//.test(src)) return;
       const iframe = document.createElement('iframe');
-      iframe.src = mapa.dataset.src ?? '';
+      iframe.src = src;
+      iframe.setAttribute(
+        'sandbox',
+        'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox',
+      );
       iframe.title = 'Mapa com a localização da Mente em Movimento, em Vila Velha – ES';
       iframe.loading = 'lazy';
       iframe.referrerPolicy = 'strict-origin-when-cross-origin';

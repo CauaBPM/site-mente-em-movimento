@@ -16,7 +16,7 @@ import {
   type Especialidade,
 } from '@/lib/conteudo';
 import { whatsappLink, mensagemArea, telefoneHref } from '@/lib/whatsapp';
-import { breadcrumbs, medicalWebPage, pessoa } from '@/lib/dados-estruturados';
+import { breadcrumbs, faqPage, medicalWebPage, pessoa } from '@/lib/dados-estruturados';
 
 export async function getStaticPaths() {
   const especialidades = await especialidadesPublicadas();
@@ -55,6 +55,7 @@ const trilha = [
 const dados = [
   breadcrumbs(site, trilha),
   medicalWebPage(site, { nome: d.h1, descricao: d.seo.descricao, caminho, slug: especialidade.id }),
+  faqPage(d.faq),
   ...profissionais.map((p) => pessoa(site, p)),
 ];
 
